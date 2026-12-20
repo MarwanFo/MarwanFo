@@ -18,6 +18,10 @@ I build web and mobile applications, with a particular interest in how teams tes
 
 > **Looking for an internship** where I can take ownership of a feature, learn from teammates, and grow as a backend or full-stack developer.
 
+<p align="center">
+  <img src="./assets/workspace-loop.gif" width="100%" alt="Late-night coding setup overlooking a Moroccan night skyline" />
+</p>
+
 ### Selected projects
 
 <table>
