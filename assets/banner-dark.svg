@@ -69,20 +69,14 @@
 
     <!-- Left Content -->
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <!-- Availability Pill -->
-      <rect x="48" y="34" width="144" height="26" rx="13" fill="#0d2622" stroke="#1e4d45" stroke-width="1" />
-      <circle cx="62" cy="47" r="6" fill="#34d399" fill-opacity="0.2" />
-      <circle cx="62" cy="47" r="3.2" fill="#34d399" />
-      <text x="74" y="51" font-size="11.5" font-weight="600" fill="#a7f3d0" letter-spacing="0.15">Open to internships</text>
-
       <!-- Name -->
-      <text x="48" y="114" font-size="44" font-weight="700" fill="#f0f6fc" letter-spacing="-1.3">Marwane Faridi<tspan fill="#2dd4bf">.</tspan></text>
+      <text x="48" y="96" font-size="46" font-weight="700" fill="#f0f6fc" letter-spacing="-1.3">Marwane Faridi<tspan fill="#2dd4bf">.</tspan></text>
 
       <!-- Role -->
-      <text x="48" y="144" font-size="15.5" font-weight="500" fill="#c9d1d9">Second-year Computer Engineering Student</text>
+      <text x="48" y="128" font-size="16" font-weight="500" fill="#c9d1d9">Second-year Computer Engineering Student</text>
 
       <!-- Focus Areas -->
-      <text x="48" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#8b949e">Full-Stack Development  ·  Cloud Infrastructure  ·  Backend Systems</text>
+      <text x="48" y="156" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" fill="#8b949e">Full-Stack Development  ·  Cloud Infrastructure  ·  Backend Systems</text>
     </g>
 
     <!-- Right Isometric Architecture Motif -->

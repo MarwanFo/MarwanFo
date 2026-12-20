@@ -193,11 +193,6 @@
       <!-- Hardware -->
       <text x="10" y="165" class="label-text">HARDWARE/AI:</text>
       <text x="130" y="165" class="value-text">DromAI Robotic Camel</text>
-
-      <!-- PFA Status -->
-      <text x="10" y="195" class="label-text">INTERNSHIP:</text>
-      <text x="130" y="195" class="value-text" fill="#4af626" font-weight="700">Seeking Summer 2026</text>
-      <circle cx="315" cy="190" r="5" class="status-pulse glow-green" />
     </g>
 
     <!-- RIGHT PANEL: CAPABILITIES & TELEMETRY -->
